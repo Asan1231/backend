@@ -1,0 +1,56 @@
+[
+  {
+    "id": "f8715e3e-5401-4859-ad9a-3349d8162054",
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 24.99,
+    "inStock": true,
+    "createdAt": "2026-12-15T09:00:00.000Z",
+    "updatedAt": "2026-12-15T09:00:00.000Z"
+  },
+  {
+    "id": "085b8fba-d083-4227-85dc-2b74c102718c",
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 89.5,
+    "inStock": false,
+    "createdAt": "2026-12-15T10:00:00.000Z",
+    "updatedAt": "2026-12-15T10:00:00.000Z"
+  },
+  {
+    "id": "069bae4b-7a5e-473b-bc02-630849d95644",
+    "name": "Cotton T-Shirt",
+    "category": "Clothing",
+    "price": 15,
+    "inStock": true,
+    "createdAt": "2026-12-15T11:00:00.000Z",
+    "updatedAt": "2026-12-15T11:00:00.000Z"
+  },
+  {
+    "id": "328a6eed-e7e8-41d1-a9cf-d190aaba54c8",
+    "name": "Running Shoes",
+    "category": "Clothing",
+    "price": 120,
+    "inStock": true,
+    "createdAt": "2026-12-15T12:00:00.000Z",
+    "updatedAt": "2026-12-15T12:00:00.000Z"
+  },
+  {
+    "id": "05e5fbc8-b29a-4efc-8090-99e40e059767",
+    "name": "Green Tea 100g",
+    "category": "Food",
+    "price": 6.75,
+    "inStock": true,
+    "createdAt": "2026-12-15T13:00:00.000Z",
+    "updatedAt": "2026-12-15T13:00:00.000Z"
+  },
+  {
+    "id": "674faae7-0475-4f48-a9cb-3edb536d833b",
+    "name": "Clean Code (book)",
+    "category": "Books",
+    "price": 32.4,
+    "inStock": false,
+    "createdAt": "2026-12-15T14:00:00.000Z",
+    "updatedAt": "2026-12-15T14:00:00.000Z"
+  }
+]
