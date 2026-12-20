@@ -6,6 +6,7 @@
 | Group | SE-2533 |
 | Last digit of student ID | 4 |
 | Variant | 4 - Products, `/api/products`, filter by `category` |
+| GitHub repository | https://github.com/Asan1231/backend |
 
 A small JSON REST API built only with Node.js built-in modules (`http`, `fs/promises`, `path`, `url`, `crypto`). No Express and no runtime dependencies. Records are stored in `data/products.json`.
 
